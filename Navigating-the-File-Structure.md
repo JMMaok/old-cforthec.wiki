@@ -2,7 +2,9 @@ In order to edit anything on the website, you need to know where to find the pag
 
 All of these things can be done through two means:
 > 1. Going through your local clone of the GitHub repository
+
 OR
+
 > 2. Clicking through the folders inside of the codeforthecarolinas.sln file in your local clone of the GitHub repository
 
 The folder names will be the same regardless of whether you are looking in your computer's File Explorer/Finder or if you opened the .sln file and clicked through the panel on the left in Microsoft Visual Studio or Visual Studio Code that shows your folders. 
