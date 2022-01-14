@@ -7,11 +7,11 @@ HTML tags tell the web browser how text should be displayed on a page and where 
 
 The markup for the Code for the Carolina's web pages is typically set up this way:
 
-* <h1></h1> = The main header for a page, typically its title (only one set of these tags should be used on each page)
-* <h2></h2> = Subheadings 
-* <p></p> = Regular paragraphs and body text
+* `<h1></h1>` = The main header for a page, typically its title (only one set of these tags should be used on each page)
+* `<h2></h2>` = Subheadings 
+* `<p></p>` = Regular paragraphs and body text
 
-If you want to create new subheadings, type a set of <h2> tags and type between the opening and closing tag. If you want to add a new paragraph to a page, type a set of <p> tags and type between the opening and closing tag. 
+If you want to create new subheadings, type a set of `<h2>` tags and type between the opening and closing tag. If you want to add a new paragraph to a page, type a set of `<p>` tags and type between the opening and closing tag. 
 
 If you want to edit text on any of our web pages, simply find the text you want to edit between a set of these tags and then change the text the way you would a normal Word document (just with tags at the start and end of your paragraphs and headings). 
 
